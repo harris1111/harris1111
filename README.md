@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a73e8,100:00c6ff&height=220&section=header&text=Nguyen%20Minh%20An&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20Engineer%20%7C%20Kubernetes%20%7C%20GCP%20%26%20AWS%20%7C%20CI/CD&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a73e8,100:00c6ff&height=220&section=header&text=Nguyen%20Minh%20An&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20Engineer%20%7C%20Kubernetes%20%7C%20GCP%20%26%20AWS%20%7C%20CI%2FCD&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ motto: "Automate everything, monitor everything, secure everything."
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harris1111&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harris1111&theme=tokyo-night&hide_border=true&area=true&radius=6" width="95%"/>
 </p>
 
 ---
